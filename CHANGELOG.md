@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.7](https://github.com/szaffarano/korrosync/compare/v0.4.6...v0.4.7) - 2026-12-11
+
+### Other
+
+- *(deps)* update rust crate clap to v4.6.10 ([#178](https://github.com/szaffarano/korrosync/pull/178))
+- *(deps)* update rust crate serde_json to v1.0.157 ([#182](https://github.com/szaffarano/korrosync/pull/182))
+- *(deps)* update rust crate redb to v5.0.1 ([#181](https://github.com/szaffarano/korrosync/pull/181))
+- *(deps)* lock file maintenance ([#180](https://github.com/szaffarano/korrosync/pull/180))
+- *(deps)* lock file maintenance ([#177](https://github.com/szaffarano/korrosync/pull/177))
+- *(renovate)* also update lock files ([#174](https://github.com/szaffarano/korrosync/pull/174))
+
 ## [0.4.6](https://github.com/szaffarano/korrosync/compare/v0.4.5...v0.4.6) - 2026-11-19
 
 ### Added
